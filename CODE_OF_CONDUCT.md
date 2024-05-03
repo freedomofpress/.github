@@ -79,7 +79,6 @@ As a member of the community, you are expected to never engage in the following 
   - Taking photographs, video, or audio recordings of someone without their consent
   - Sustained disruption of talks, events, or meetings
   - Inappropriate physical contact
-  - Unwelcome sexual attention
   - Revealing other people's personal details ("doxing") without consent, or threatening to do so.
   - Violation of people's stated personal boundaries
   - Misrepresenting association with FPF and its projects, and/or misrepresenting
